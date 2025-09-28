@@ -1,0 +1,97 @@
+/* frontend/css/styles.css */
+:root {
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --accent:#2c7be5;
+  --muted:#6b7280;
+}
+*{
+      box-sizing:border-box;
+      font-family:Inter, system-ui, Arial
+}
+body{
+      margin:0;background:linear-gradient(180deg,#eef2ff 0%,var(--bg) 100%);
+      color:#0f172a
+}
+header{
+      display:flex;justify-content:space-between;
+      align-items:center;padding:16px 32px;
+      background:transparent
+}
+h1{
+      margin:0;color:var(--accent)
+}
+.container{
+      display:grid;
+      place-items:center;
+      height:100vh;
+      padding:16px
+}
+.card{
+      background:var(--card);
+      padding:28px;
+      border-radius:12px;
+      box-shadow:0 6px 30px rgba(2,6,23,0.08);
+      width:360px;
+      text-align:center
+}
+input,select{
+      width:100%;
+      padding:10px;
+      margin:8px 0;
+      border-radius:8px;
+      border:1px solid #e6eef8
+}
+button{
+      background:var(--accent);
+      color:white;padding:10px 14px;
+      border-radius:8px;
+      border:none;
+      cursor:pointer
+}
+.msg{
+      margin-top:8px;
+      color:crimson;
+      font-size:14px
+}
+.controls{
+      padding:16px
+}
+.table{
+      width:100%;border-collapse:collapse;
+      background:var(--card);
+      margin:8px 0
+}
+.table th, .table td{
+      padding:8px 12px;
+      border-bottom:1px solid #e6eef8
+}
+.table th{
+      background:#f8fbff;
+      text-align:left
+}
+button.small{
+      padding:6px 8px;
+      font-size:13px
+}
+.modal{
+      position:fixed;
+      inset:0;
+      background:rgba(2,6,23,0.5);
+      display:flex;justify-content:center;
+      align-items:center
+}
+.modal-content{
+      background:var(--card);
+      padding:20px;
+      border-radius:12px;width:420px
+}
+.hidden{
+      display:none
+}
+.modal-actions{
+      display:flex;
+      gap:8px;
+      justify-content:flex-end;
+      margin-top:8px
+}
